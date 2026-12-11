@@ -1,43 +1,57 @@
-# Template Repository
+# MARVIN
 
-Starter repository for Go applications with shared development checks and tooling.
+**Organizational understanding, applied to work.**
 
-Install [mise](https://mise.jdx.dev/getting-started.html), then run:
+MARVIN is an experimental platform exploring how organizations can develop, maintain, and apply shared understanding across people, applications, and AI agents.
 
-```text
-mise trust
-mise install
-mise run all
-```
+The premise is simple: **Information is cheap. Understanding is not.**
 
-Use `mise tasks ls` to list tasks, `mise run dev` to inspect the `dev/` folder,
-`mise run test` to run tests, and `mise run run` to start the example application.
+## The Idea
 
-See [development tooling](docs/tooling.md) for configuration, maintenance, and
-release commands. The [documentation index](docs/README.md) lists technical guides.
+Organizations accumulate information in documents, conversations, systems, and people's experience. Yet this information rarely captures the context, assumptions, relationships, and reasoning necessary to apply it reliably.
 
-## How to use the dev folder for agentic development
+MARVIN explores an alternative to traditional document-centric knowledge management.
 
-The `dev` folder contains a blueprint for effectively organizing and managing agentic development tasks and workflows.
+Rather than treating documents as knowledge, it aims to represent organizational understanding explicitly, while preserving different perspectives and the context in which they are valid.
 
-The main idea is that nothing there is specific to agentic development. The same ideas are applicable to human teams as well. The main difference is that LLMs are significantly faster and therefore need more frequent guidance and oversight.
+## Core Principles
 
-My flow usually starts with an idea or an assignment. Before I dive into the details, I use `dev/study` and create a prompt that explores the topic and gathers relevant information and insights before moving on to implementation.
+- **Knowledge is contextual.** Different perspectives can coexist without being contradictory.
+- **Knowledge is living.** Understanding evolves through experience, decisions, and everyday work.
+- **Knowledge is decentralized.** Domains own their understanding while sharing common concepts and relationships.
+- **Knowledge is actionable.** People, applications, and agents can apply organizational understanding directly within their workflows.
+- **Knowledge maintenance must be effortless.** People contribute naturally; the system handles the complexity of structuring and connecting knowledge.
+- **AI is an interface, not an authority.** Language models help people interact with knowledge but do not determine what is true.
 
-The prompt usually contains facts that I already know, information gathered from other repositories, real data, and basically anything that can help the agent understand the context and make informed decisions.
+## Conceptual Architecture
 
-Then I instruct the agent to fill in the gaps with additional research and insights, make recommendations, and propose the next steps for implementation. I especially ask it to put questions and uncertainties, together with recommendations, into a separate file so that I can review and address them systematically.
+MARVIN explores three complementary capabilities:
 
-These questions are important signals that often point to wrong assumptions or gaps in my understanding. This often leads me to discard the study and start again with a revised prompt focused on clarifying assumptions and filling knowledge gaps.
+1. **Knowledge Foundation:** Contextual concepts, assertions, relationships, evidence, and perspectives.
+2. **Knowledge Maintenance:** Continuous evolution of organizational understanding through natural interactions and operational feedback.
+3. **Knowledge Application:** Making understanding accessible to people, business processes, and AI agents through interfaces such as MCP.
 
-After I am satisfied with the study and the clarified assumptions, I move on to the implementation plan. I instruct the agent to create a detailed plan, breaking the work down into manageable steps and identifying dependencies and potential challenges.
+The architecture favors explicit knowledge, deterministic operations where practical, and small, replaceable language models.
 
-In the last step, I execute the plan, monitor progress, and make adjustments as needed. I often do this manually, one step at a time, briefly reviewing the changes when something unexpected occurs or when I need to provide additional guidance to the agent.
+## Example Applications
 
-This may look very inefficient at first glance, but it allows for careful oversight and helps ensure that the agent's actions align with the intended plan. Over time, this process helps refine both the agent's performance and my own understanding of the tasks at hand. Also see [Ironies of Automation](https://en.wikipedia.org/wiki/Ironies_of_Automation) for a better understanding of the trade-offs involved in automation and the need for human oversight.
+- **Product Management:** Design features informed by existing capabilities, constraints, and customer needs.
+- **Customer Support:** Resolve issues using contextual knowledge of product configurations and limitations.
+- **Engineering:** Apply architectural decisions, domain concepts, and business constraints during development.
+- **Operations:** Support processes with continuously evolving organizational understanding.
 
-The `issues` and `backlog` folders are used to track known issues and improvements that are not urgent or immediate. They are usually useful as references during the study and planning phases.
+## Research Questions
 
-## Links
+- Can organizational knowledge be maintained without requiring people to become knowledge engineers?
+- Can useful understanding emerge from ordinary work rather than dedicated documentation?
+- How can decentralized perspectives remain connected without forcing a universal truth?
+- How much language-model capability is actually necessary when organizational knowledge is explicit?
+- Can the cost of maintaining useful knowledge become low enough to make continuous maintenance sustainable?
 
-- [HTMX and Go for WebUI](https://www.alexedwards.net/blog/how-i-use-htmx-with-go)
+## Status
+
+**Early-stage research and architectural exploration.**
+
+MARVIN is an internal codename inspired by Douglas Adams' *The Hitchhiker's Guide to the Galaxy*.
+
+> A brain the size of a planet. Finally given something useful to do.
